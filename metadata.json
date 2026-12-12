@@ -1,0 +1,6 @@
+{
+  "name": "OMNIS-X Digital Twin",
+  "description": "Constraint-based interactive 3D institutional digital twin with cascading failure and recovery simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
